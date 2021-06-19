@@ -18,8 +18,3 @@ TRPG自体が活発になればいいと思う。
 長くシステムを維持する環境を作りたい。
 
 ![展望](https://user-images.githubusercontent.com/85293521/122639458-f4c52f00-d134-11eb-9805-77eb045682b3.png)
-
-
-## 構成図作成(仮)
-![architecture](https://user-images.githubusercontent.com/85293521/122639476-0dcde000-d135-11eb-980a-daae2be9cbcb.png)
-
